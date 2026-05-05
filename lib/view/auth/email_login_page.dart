@@ -1,0 +1,160 @@
+import 'package:naturalbornfoolmobile/controller/auth/login_controller.dart';
+import 'package:naturalbornfoolmobile/theme/font_manager.dart';
+import '../../common_functions/common_imports.dart';
+
+// ignore: must_be_immutable
+class EmailLoginPage extends StatelessWidget {
+  EmailLoginPage({Key? key}) : super(key: key);
+
+  TextEditingController emailController = TextEditingController();
+  TextEditingController passwordController = TextEditingController();
+
+  final _formKey = GlobalKey<FormState>();
+
+  @override
+  Widget build(BuildContext context) {
+    //Controller
+    final loginController = Get.put(LoginController());
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text(NNavigationTitleStrings.login),
+        titleTextStyle: TextStyle(
+          color: Colors.black,
+          fontWeight: FontWeight.bold,
+          fontSize: MyFonts.size18,
+        ),
+        centerTitle: true,
+        backgroundColor: Colors.white,
+        iconTheme: const IconThemeData(color: Colors.black),
+      ),
+      body: ListView(
+        physics: const BouncingScrollPhysics(),
+        children: [
+          const SizedBox(height: 50.0),
+          SizedBox(
+            width: 100,
+            height: 150,
+            child: Image.asset(NImageName.nbfIcon),
+          ),
+          const SizedBox(height: 50.0),
+          Form(
+            key: _formKey,
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.only(right: 20.0, left: 20.0),
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: Colors.grey[300]!.withOpacity(0.8),
+                      borderRadius: const BorderRadius.all(Radius.circular(20.0)),
+                    ),
+                    child: TextFormField(
+                      validator: (val) => val!.isEmpty ? NPlaceholderStrings.emailEmpty : null,
+                      cursorColor: Colors.purple,
+                      controller: emailController,
+                      style: TextStyle(
+                        color: Colors.purple,
+                        fontSize: MyFonts.size16,
+                        fontWeight: FontWeight.w500,
+                      ),
+                      decoration: InputDecoration(
+                        contentPadding: const EdgeInsets.only(left: 20.0),
+                        hintText: NLabelStrings.email,
+                        hintStyle: TextStyle(
+                          color: Colors.purple,
+                          fontSize: MyFonts.size16,
+                          fontWeight: FontWeight.w500,
+                        ),
+                        border: InputBorder.none,
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 20.0),
+                Padding(
+                  padding: const EdgeInsets.only(right: 20.0, left: 20.0),
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: Colors.grey[300]!.withOpacity(0.8),
+                      borderRadius: const BorderRadius.all(Radius.circular(20.0)),
+                    ),
+                    child: TextFormField(
+                      validator: (val) => val!.length < 6 ? NPlaceholderStrings.password : null,
+                      cursorColor: Colors.purple,
+                      controller: passwordController,
+                      style: TextStyle(
+                        color: Colors.purple,
+                        fontSize: MyFonts.size16,
+                        fontWeight: FontWeight.w500,
+                      ),
+                      obscureText: true,
+                      decoration: InputDecoration(
+                        contentPadding: const EdgeInsets.only(left: 20.0),
+                        hintText: NLabelStrings.password,
+                        hintStyle: TextStyle(
+                          color: Colors.purple,
+                          fontSize: MyFonts.size16,
+                          fontWeight: FontWeight.w500,
+                        ),
+                        border: InputBorder.none,
+                      ),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 20.0),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 20.0),
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(30.0),
+                    onTap: () async {
+                      var email = emailController.text;
+                      var password = passwordController.text;
+                      if (_formKey.currentState!.validate()) {
+                        if (!loginController.isLoading.value) {
+                          loginController.doLogin(email, password);
+                        }
+                      }
+                    },
+                    child: Container(
+                      height: 50.0,
+                      width: double.infinity,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(30.0),
+                        gradient: LinearGradient(
+                          begin: Alignment.centerLeft,
+                          end: Alignment.bottomRight,
+                          stops: const [0.1, 0.5, 0.9],
+                          colors: [
+                            Colors.purple[300]!.withOpacity(0.8),
+                            Colors.purple[500]!.withOpacity(0.8),
+                            Colors.purple[800]!.withOpacity(0.8),
+                          ],
+                        ),
+                      ),
+                      child: (!loginController.isLoading.value)
+                          ? Text(
+                              NButtonLabelStrings.login,
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: MyFonts.size16,
+                                fontWeight: FontWeight.w500,
+                              ),
+                            )
+                          : const Center(
+                              child: CircularProgressIndicator(
+                                color: Colors.white,
+                              ),
+                            ),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

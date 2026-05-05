@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "386139678264",
+    "project_id": "naturalbornfool-323f3",
+    "storage_bucket": "naturalbornfool-323f3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:386139678264:android:b06509cc2b416668d728cd",
+        "android_client_info": {
+          "package_name": "com.naturalbornfool.nbfapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "386139678264-9r7autc7prp6a3dj47tqlqv9b4nldpiq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.naturalbornfool.nbfapp",
+            "certificate_hash": "caee755e6677345f839ba4fca2e840bd4989c05c"
+          }
+        },
+        {
+          "client_id": "386139678264-sfplrani7dkm96u9n2c6bimr9um47j5l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.naturalbornfool.nbfapp",
+            "certificate_hash": "c5b5180b7765ac54fd0a00cd95dcb0c73647c655"
+          }
+        },
+        {
+          "client_id": "386139678264-rbap857utrhfbriiv8172ncpjjhdj39l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiyunybZvtzJ-HjivST9XPHlsmipuWZbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "386139678264-rbap857utrhfbriiv8172ncpjjhdj39l.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "386139678264-1cfcvgdo3h15tg0r4sp15tpg4dspo1m4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.naturalbornfool.nbf"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

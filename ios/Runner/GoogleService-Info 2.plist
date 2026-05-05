@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>852051100717-r8pptl0ugmob9l74hkalq25ju2u8b581.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.852051100717-r8pptl0ugmob9l74hkalq25ju2u8b581</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>852051100717-0qotdnint19ckj071kiodeiqj3c8lgqg.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCfqqo5NIusRH2bAM3czU3RnTI7jKOC_HI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>852051100717</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.naturalbornfool.nbf</string>
+	<key>PROJECT_ID</key>
+	<string>naturalbornfool-d0c0b</string>
+	<key>STORAGE_BUCKET</key>
+	<string>naturalbornfool-d0c0b.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:852051100717:ios:68c1f2e845f58a4f0524a4</string>
+	<key>DATABASE_URL</key>
+	<string>https://naturalbornfool-d0c0b-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>
